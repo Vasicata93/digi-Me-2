@@ -1,0 +1,7 @@
+{
+  "name": "UILDER",
+  "description": "A local-first, open-source workspace application with AI integration, featuring seamless sync and block-based editing.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
